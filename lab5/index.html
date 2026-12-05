@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №5 з курсу Основи FE-технологій: події та регулярні вирази в JavaScript.">
+    <title>Старобінська Валентина Сергіївна, ІМ-44, ЛР-5, варіант 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Завдання 1. Форма з перевіркою регулярними виразами</h2>
+
+    <div class="columns">
+        <form id="form" novalidate>
+            <h3>Форма для заповнення</h3>
+
+            <div class="field" id="row-fio">
+                <label for="fio">ПІБ</label>
+                <input type="text" id="fio" placeholder="Старобінська В.С.">
+                <span class="error"></span>
+            </div>
+
+            <div class="field" id="row-phone">
+                <label for="phone">Телефон</label>
+                <input type="text" id="phone" placeholder="(063)-123-45-67">
+                <span class="error"></span>
+            </div>
+
+            <div class="field" id="row-idcard">
+                <label for="idcard">ID-card</label>
+                <input type="text" id="idcard" placeholder="КВ №123456">
+                <span class="error"></span>
+            </div>
+
+            <div class="field" id="row-faculty">
+                <label for="faculty">Факультет</label>
+                <input type="text" id="faculty" placeholder="ФІОТ">
+                <span class="error"></span>
+            </div>
+
+            <div class="field" id="row-birth">
+                <label for="birth">Дата народження</label>
+                <input type="text" id="birth" placeholder="30.12.2006">
+                <span class="error"></span>
+            </div>
+
+            <button type="submit">Підтвердити</button>
+        </form>
+
+        <div id="result" class="result">
+            <h3>Введені дані</h3>
+            <p class="hint">Тут з'являться дані після успішної перевірки.</p>
+        </div>
+    </div>
+
+    <h2>Завдання 2. Таблиця 6×6</h2>
+
+    <p>
+        <label for="palette">Палітра:</label>
+        <input type="color" id="palette" value="#ff0000">
+        Наведіть курсор на клітинку 3 (випадковий колір), клікніть (колір з палітри),
+        подвійний клік (клітинки головної діагоналі).
+    </p>
+
+    <table id="grid"></table>
+
+    <script src="script.js"></script>
+</body>
+</html>
