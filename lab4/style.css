@@ -1,0 +1,19 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+#gallery img {
+    display: block;
+    margin-bottom: 8px;
+}
+
+#buttons {
+    margin: 12px 0 30px;
+}
+
+#buttons button {
+    padding: 4px 10px;
+    margin-right: 4px;
+    cursor: pointer;
+}
