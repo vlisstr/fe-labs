@@ -1,0 +1,65 @@
+/* ЛР-2, завдання 2, варіант 3: три повернуті квадрати зі скругленими кутами */
+
+.figures {
+    display: flex;
+    gap: 60px;
+}
+
+.fig {
+    width: 240px;
+    height: 240px;
+}
+
+.sq {
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    border: 2px solid #000000;
+    border-radius: 16px;
+}
+
+.sq-blue    { background-color: #b9cde4; }
+.sq-yellow  { background-color: #ffff00; }
+.sq-magenta { background-color: #cc0066; }
+
+/* ---------- Версія 1: position ---------- */
+.fig-position {
+    position: relative;           /* контейнер відліку для absolute */
+}
+.fig-position .sq {
+    position: absolute;
+}
+.fig-position .sq-blue {
+    top: 10px;
+    left: 70px;
+    transform: rotate(45deg);
+}
+.fig-position .sq-yellow {
+    top: 100px;
+    left: 20px;
+    transform: rotate(-12deg);
+}
+.fig-position .sq-magenta {
+    top: 100px;
+    left: 120px;
+    transform: rotate(12deg);
+}
+
+/* ---------- Версія 2: transform ---------- */
+.fig-transform {
+    display: grid;                /* усі квадрати в одній комірці, зсув тільки через transform */
+}
+.fig-transform .sq {
+    grid-area: 1 / 1;
+    align-self: start;
+    justify-self: start;
+}
+.fig-transform .sq-blue {
+    transform: translate(70px, 10px) rotate(45deg);
+}
+.fig-transform .sq-yellow {
+    transform: translate(20px, 100px) rotate(-12deg);
+}
+.fig-transform .sq-magenta {
+    transform: translate(120px, 100px) rotate(12deg);
+}

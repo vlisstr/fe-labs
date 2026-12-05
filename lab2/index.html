@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Старобінська Валентина Сергіївна, ІМ-44, ЛР-2, варіант 3</title>
+
+    <!-- Завдання 2: стилі зображень в окремому файлі -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Завдання 1: стилі таблиці в цьому ж файлі (nn = 03, варіант 3) -->
+    <style>
+        table.var3 {
+            border-collapse: collapse;
+            width: 700px;
+            margin-bottom: 30px;
+        }
+        table.var3 td {
+            border: 2px solid #222222;
+            padding: 12px;
+            height: 40px;
+            color: #111111; /* контрастний до #038f8f і #f5f503 (перевірено на color.adobe.com) */
+        }
+        /* 1-й рядок */
+        table.var3 tr.row1 td { background-color: #038f8f; }
+        /* 2-й рядок */
+        table.var3 tr.row2 td { background-color: #f5f503; }
+        /* при наведенні кольори змінюються на протилежні */
+        table.var3 tr.row1:hover td { background-color: #f5f503; }
+        table.var3 tr.row2:hover td { background-color: #038f8f; }
+    </style>
+</head>
+<body>
+
+    <h3>Завдання 1. Таблиця (варіант 3)</h3>
+
+    <table class="var3">
+        <tr class="row1">
+            <td rowspan="2">Старобінська</td>
+            <td>Валентина</td>
+            <td colspan="2" rowspan="2">Сергіївна</td>
+        </tr>
+        <tr class="row2">
+            <td>ІМ-44, ЛР-2, Варіант 3</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td colspan="2">&nbsp;</td>
+        </tr>
+    </table>
+
+    <h3>Завдання 2. Зображення (варіант 3)</h3>
+
+    <div class="figures">
+
+        <!-- Версія 1: розташування через position -->
+        <div class="fig fig-position">
+            <div class="sq sq-blue"></div>
+            <div class="sq sq-yellow"></div>
+            <div class="sq sq-magenta"></div>
+        </div>
+
+        <!-- Версія 2: розташування через transform -->
+        <div class="fig fig-transform">
+            <div class="sq sq-blue"></div>
+            <div class="sq sq-yellow"></div>
+            <div class="sq sq-magenta"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
