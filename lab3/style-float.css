@@ -1,0 +1,66 @@
+/* ЛР-3, завдання 1, варіант 3: блочна верстка на float, ширини у відсотках */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #bdbdbd;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+#container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 5%;
+    background: #ffffff;
+}
+
+#header {
+    width: 100%;
+    background: #6ef257;
+}
+
+#header img,
+#main img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#sidebar {
+    float: left;
+    width: 25%;
+    padding: 20px;
+    background: #8f94fb;
+    color: #ffffff;
+}
+
+#main {
+    float: right;
+    width: 75%;
+    background: #aee4f5;
+}
+
+#clear {
+    clear: both;
+}
+
+#footer {
+    width: 100%;
+    padding: 20px;
+    background: #faf3b5;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    #sidebar,
+    #main {
+        float: none;
+        width: 100%;
+    }
+}
